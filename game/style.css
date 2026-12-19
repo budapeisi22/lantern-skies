@@ -1,0 +1,22 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0b1120;
+  overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#wrap {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(1100px 640px at 50% 28%, #2a3d63, #0b1120 72%);
+}
+canvas {
+  width: min(100vw, 177.78vh);
+  height: min(56.25vw, 100vh);
+  display: block;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+  touch-action: none;
+}
