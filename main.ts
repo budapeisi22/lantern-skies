@@ -1,12 +1,12 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Lantern Skies — Dawn Courier, entered in make.fun's best-flight-game bounty.
+// This entrypoint hands the game in: it copies game/ (the static chase-view
+// flight game: index.html, style.css, src/main.js, src/audio.js — no library,
+// no network request) and screenshots/ (title, rings, landing, won) from
+// beside this file to /output, then writes /output/dossier.json with the
+// vendored make.fun library so the judge can read the entry. The flight
+// itself — twelve golden lantern rings over a river valley, golden-core
+// PERFECT bonuses, wind and gusts, stall discipline, a PAPI-guided graded
+// dusk landing — lives entirely under game/; this file only delivers it.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
